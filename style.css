@@ -17,3 +17,8 @@ button {
     border-radius: 6px;
     cursor: pointer;
 }
+
+.toggle{
+    background-color:black;
+    color:white;
+}
