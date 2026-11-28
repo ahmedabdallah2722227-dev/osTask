@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: 'Docker login'
-        run: 'docker login --username ${{secrets.USERNAME}} --password ${{secrets.TOKEN}}'
+        run: 'docker login --username ${{secrets.username}} --password ${{secrets.token}}'
       - name: 'Docker create image'
         run: 'docker build -t ${{secrets.USERNAME}} .'
 
