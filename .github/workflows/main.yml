@@ -8,6 +8,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - name: 'listing'
-        run: 'ls'
+      - name: 'Docker login'
+        run: 'docker login --username ${{secrets.USERNAME}} --password ${{secrets.TOKEN}}'
+      - name: 'Docker create image'
+        run: 'docker build -t ${{secrets.USERNAME}} .'
+
 
